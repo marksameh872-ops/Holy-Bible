@@ -1,0 +1,7 @@
+{
+  "name": "قراءة الكتاب المقدس - Christian Bible Reader",
+  "description": "A spiritually inspiring Arabic Christian Bible reading application with high-quality priest-like TTS audio generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

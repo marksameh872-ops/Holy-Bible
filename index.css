@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-spiritual: "Amiri", serif;
+}
+
+body {
+  @apply bg-stone-50 text-stone-900 overflow-x-hidden;
+}
